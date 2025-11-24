@@ -1,0 +1,21 @@
+[project]
+name = "opentelemetry-and-logger"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "colorama>=0.4.6",
+    "opentelemetry-distro>=0.59b0",
+    "opentelemetry-exporter-otlp>=1.38.0",
+    "opentelemetry-instrumentation-logging>=0.59b0",
+]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.14.6",
+    "ty>=0.0.1a27",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
